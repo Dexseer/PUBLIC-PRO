@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: url("BI.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    color: #ffffff;
+}
+
+
+/* NAVBAR */
+/* Neon black & green header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #000; /* black background */
+    color: #00FF00; /* neon green text */
+    text-shadow: 0 0 5px #00FF00, 0 0 10px #00FF00, 0 0 20px #00FF00;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 0 20px #00FF00; /* subtle green glow */
+}
+
+header .logo {
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 0 0 5px #00FF00, 0 0 10px #00FF00, 0 0 20px #00FF00;
+}
+
+header nav a {
+    color: #00FF00;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 5px #00FF00, 0 0 10px #00FF00;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #00FF00;
+    text-shadow: 0 0 10px #00FF00, 0 0 20px #00FF00, 0 0 30px #00FF00;
+}
+
+@keyframes neonGlow {
+    0%, 100% {
+        text-shadow: 0 0 5px #00FF00, 0 0 10px #00FF00, 0 0 20px #00FF00;
+    }
+    50% {
+        text-shadow: 0 0 10px #00FF00, 0 0 20px #00FF00, 0 0 40px #00FF00;
+    }
+}
+
+header .logo {
+    animation: neonGlow 1.5s infinite alternate;
+}
+
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 50px;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+}
+
+.hero-text span {
+    color: #00bfff;
+}
+
+.hero-text button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #00bfff;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero-text button:hover {
+    background: #0099cc;
+}
+
+.hero-img img {
+    width: 280px;
+    border-radius: 12px;
+    border: 2px solid #00bfff;
+}
+
+/* SECTIONS */
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* SKILLS */
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+    padding: 0 50px;
+}
+
+.skill-card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: #00bfff;
+}
+
+/* PROJECTS */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 0 50px;
+}
+
+.project-card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    border-color: #00bfff;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    padding: 50px;
+}
+
+/* Intro pop-up box */
+.intro-box {
+    position: absolute;
+    top: 110%;
+    left: 50%;
+    transform: translateX(-50%) scale(0.7);
+    width: 260px;
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid #00ff99;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.4s ease;
+}
+
+/* Visible state */
+.intro-box.show {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+    pointer-events: auto;
+}
+
+/* Picture hover glow */
+#profilePic {
+    width: 280px;
+    border-radius: 12px;
+    border: 2px solid #00ff99;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+#profilePic:hover {
+    box-shadow: 0 0 20px #00ff99;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: #000;
+    border-top: 2px solid #00ff99;
+    color: #00ffcc;
+    margin-top: 50px;
+    box-shadow: 0 -5px 20px #00ff99;
+}
+
+.footer span {
+    color: #00ff99;
+    font-weight: bold;
+}
+
